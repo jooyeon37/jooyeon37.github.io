@@ -86,10 +86,16 @@ content:
     layout: list # Type of content section (list/text)
     content:
       - layout: left
+        title: GOMACTech (Accepted)
+        sub_title: March 25 2027
+        description: | # this will include new lines to allow paragraphs       
+          Jooyeon Jeong, Rohan Soni, Richard Chen, Alexander Graening, Emma Cao, Anthony Foo, Osama Hammad, Cho Moon, Puneet Gupta. <br>
+          “Open Infrastructure for 3D IC Design”    
+      - layout: left
         title: DRYAD
         sub_title: An open data publishing platform
         description: | # this will include new lines to allow paragraphs       
-          Jooyeon Jeong, Rohan Soni, Anthony Foo, Richard Chen, Alexander Graening, Cho Moon, Dooseok Yoon, Osama Reheem, Andrew Kahng, Puneet Gupta. <br>
+          Jooyeon Jeong, Rohan Soni, Anthony Foo, Richard Chen, Alexander Graening, Cho Moon, Dooseok Yoon, Osama Hammad, Andrew Kahng, Puneet Gupta. <br>
           “Data from: An open-source benchmark suite of 3D-IC testcases.”    
       - layout: left
         title: arxiv
