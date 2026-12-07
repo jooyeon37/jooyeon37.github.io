@@ -75,12 +75,14 @@ content:
         description: |
           Seoul National University
           Electrical and Computer Engineering
+          GPA: 3.81/4.3
       - layout: left
         title: Bachelor
         sub_title: 2016-2020
         description: |
           Chung-ang University
           Electrical and Electronics Engineering
+          GPA: 4.25/4.5
 
   - title: Papers # Title for the section
     layout: list # Type of content section (list/text)
