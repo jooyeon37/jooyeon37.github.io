@@ -87,6 +87,12 @@ content:
     layout: list # Type of content section (list/text)
     content:
       - layout: left
+        title: arxiv
+        sub_title: Submitted on 16 Dec 2026
+        description: | # this will include new lines to allow paragraphs       
+          Alexander Phillip Graening, Jialong Chen, Zhichao Chen, Marko Simicic, Jooyeon Jeong, Puneet Gupta. <br>
+          “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.”     
+      - layout: left
         title: GOMACTech (Accepted)
         sub_title: March 25 2027
         description: | # this will include new lines to allow paragraphs       
